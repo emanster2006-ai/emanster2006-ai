@@ -53,6 +53,6 @@ Judge scores are proxies, which is why every non-correct judge label was reviewe
 
 ## What a reviewer can inspect now
 
-CI runs 154 backend unit/integration tests, 15 frontend unit tests, 4 Playwright browser tests, lint/format checks, and a dependency audit. The README shows [real answers from the local stack](https://github.com/emanster2006-ai/Project-w-emanster#demo), including one known miss.
+CI runs 172 backend unit/integration tests, 15 frontend unit tests, 4 Playwright browser tests, lint/format checks, and a dependency audit. The README shows [real answers from the local stack](https://github.com/emanster2006-ai/Project-w-emanster#demo), including one known miss.
 
 The public repository contains the Next.js frontend, API routes, deterministic contract tests, chunker and Presidio unit tests, CI, and setup instructions. The README identifies ownership and separates implementation from measured results. Deployment of the complete hosted pipeline remains unverified.
