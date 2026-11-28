@@ -8,7 +8,7 @@
 
 Financial questions often require finding the right filing evidence and checking that an answer follows from it. SecureRAG combines evidence retrieval with structured generation and experimental security controls. The current ingestion path uses FinanceBench evidence snippets; it should not be described as a validated full-filing research service.
 
-This is a team project. **My focus is the Next.js frontend, API integration, CI/CD, API hardening, the retrieval benchmark and improvements, the end-to-end answer-accuracy evaluation, and the counterfactual grounding benchmark. Erik built the original scaffold, evaluation framework, and first retrieval pipeline.** These descriptions distinguish project architecture from individual authorship.
+**I've done all development since October 2026: the Next.js frontend, API integration, CI/CD, API hardening, the retrieval benchmark and improvements, the end-to-end answer-accuracy evaluation, and the counterfactual grounding benchmark.** A teammate, Erik Ellis, wrote the initial scaffold, evaluation framework and first retrieval pipeline (March 30 to April 1, 2026).
 
 ## Architecture
 
