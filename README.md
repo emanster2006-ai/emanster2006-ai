@@ -31,11 +31,12 @@ A school team project building aircraft detectors from ADS-B observations. **My 
 
 A team project for financial question answering over SEC filing evidence, using hybrid retrieval, reranking, structured generation, and experimental security controls.
 
-- **My focus:** the Next.js frontend, API integration, CI/CD, API hardening, and the retrieval benchmark and improvements.
+- **My focus:** the Next.js frontend, API integration, CI/CD, API hardening, the retrieval benchmark and improvements, the answer-accuracy evaluation, and the counterfactual grounding benchmark.
 - **Erik's focus:** the original scaffold, evaluation framework, and first retrieval pipeline.
 - Raised top-5 retrieval recall from 70% to 94% (top-8: 96%) on 150 FinanceBench questions with company and fiscal-period chunk headers and fiscal-year-aware reranking. The benchmark runs without API keys (`make retrieval-bench`); [results and rejected experiments](https://github.com/emanster2006-ai/Project-w-emanster/blob/main/docs/BENCHMARKS.md).
-- 106 backend, 12 frontend, and 3 browser (Playwright) tests in CI, plus a dependency audit. [Screenshots of real answers](https://github.com/emanster2006-ai/Project-w-emanster#demo).
-- End-to-end answer accuracy has not been measured yet. [Case study and evidence limits](projects/secure-rag.md).
+- 172 backend, 15 frontend, and 4 browser (Playwright) tests in CI, plus a dependency audit. [Screenshots of real answers](https://github.com/emanster2006-ai/Project-w-emanster#demo).
+- Answers 120/150 FinanceBench questions correctly (80.0%), judged by a second model with every miss checked by hand ([results](https://github.com/emanster2006-ai/Project-w-emanster/blob/main/docs/BENCHMARKS.md)).
+- Built a counterfactual benchmark that edits the retrieved filing four ways (figure changed, other year changed, evidence removed). It caught the model inventing figures when the evidence was missing; a one-rule prompt fix raised held-out passes from 10/15 to 12/15, but a paired 150-question rerun showed it over-refusing answerable calculations, so it was kept opt-in ([method and results](https://github.com/emanster2006-ai/Project-w-emanster/blob/main/docs/COUNTERFACTUAL.md)). [Case study and evidence limits](projects/secure-rag.md).
 
 ## Tools I use
 
