@@ -29,10 +29,11 @@ A school team project building aircraft detectors from ADS-B observations. **My 
 
 ### [SecureRAG](https://github.com/emanster2006-ai/Project-w-emanster)
 
-A team project for financial question answering over SEC filing evidence, using hybrid retrieval, reranking, structured generation, and experimental security controls.
+**[Live demo](https://securerag-replay.vercel.app)**: step through recorded grounding-benchmark cases in the browser.
 
-- **My focus:** the Next.js frontend, API integration, CI/CD, API hardening, the retrieval benchmark and improvements, the answer-accuracy evaluation, and the counterfactual grounding benchmark.
-- **Erik's focus:** the original scaffold, evaluation framework, and first retrieval pipeline.
+Financial question answering over SEC filing evidence, using hybrid retrieval, reranking, structured generation, and experimental security controls.
+
+- **I've done all development since October 2026:** the Next.js frontend, API integration, CI/CD, API hardening, the retrieval benchmark and improvements, the answer-accuracy evaluation, and the counterfactual grounding benchmark. A teammate, Erik Ellis, wrote the initial scaffold (March to April 2026).
 - Raised top-5 retrieval recall from 70% to 94% (top-8: 96%) on 150 FinanceBench questions with company and fiscal-period chunk headers and fiscal-year-aware reranking. The benchmark runs without API keys (`make retrieval-bench`); [results and rejected experiments](https://github.com/emanster2006-ai/Project-w-emanster/blob/main/docs/BENCHMARKS.md).
 - 172 backend, 15 frontend, and 4 browser (Playwright) tests in CI, plus a dependency audit. [Screenshots of real answers](https://github.com/emanster2006-ai/Project-w-emanster#demo).
 - Answers 120/150 FinanceBench questions correctly (80.0%), judged by a second model with every miss checked by hand ([results](https://github.com/emanster2006-ai/Project-w-emanster/blob/main/docs/BENCHMARKS.md)).
