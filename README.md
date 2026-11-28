@@ -29,6 +29,8 @@ A school team project building aircraft detectors from ADS-B observations. **My 
 
 ### [SecureRAG](https://github.com/emanster2006-ai/Project-w-emanster)
 
+**[Live demo](https://securerag-replay.vercel.app)**: step through recorded grounding-benchmark cases in the browser.
+
 Financial question answering over SEC filing evidence, using hybrid retrieval, reranking, structured generation, and experimental security controls.
 
 - **I've done all development since October 2026:** the Next.js frontend, API integration, CI/CD, API hardening, the retrieval benchmark and improvements, the answer-accuracy evaluation, and the counterfactual grounding benchmark. A teammate, Erik Ellis, wrote the initial scaffold (March to April 2026).

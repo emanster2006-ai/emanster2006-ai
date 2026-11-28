@@ -1,5 +1,7 @@
 # SecureRAG
 
+**[Live demo](https://securerag-replay.vercel.app)**: step through recorded grounding-benchmark cases in the browser (no sign-up, no model calls).
+
 **An experimental financial document question-answering system with an inspectable evaluation path.**
 
 [Source and setup](https://github.com/emanster2006-ai/Project-w-emanster) · [Benchmark protocol](https://github.com/emanster2006-ai/Project-w-emanster/blob/main/docs/BENCHMARKS.md)
